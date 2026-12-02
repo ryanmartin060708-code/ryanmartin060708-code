@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title">
+<title id="title">Ryan Martin • Software engineering • Bengaluru, India</title>
+<style>
+.trace{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.6s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+</style>
+<rect width="960" height="200" rx="14" fill="#101d24"/>
+<g font-family="system-ui,sans-serif"><text x="42" y="93" font-size="51" font-weight="650" fill="#f3f6ef">Ryan Martin</text><text x="44" y="136" font-size="22" fill="#a6daca">Software engineering · Bengaluru</text></g>
+<g fill="none" stroke-width="3" stroke-linecap="round"><path d="M505 115H914" stroke="#608a84"/><path class="trace" pathLength="1" d="M583 115C608 115 608 57 638 57H749C782 57 779 115 816 115H914" stroke="#a7e6c7"/></g>
+<g fill="#101d24" stroke="#a7e6c7" stroke-width="3"><circle cx="544" cy="115" r="7"/><circle cx="583" cy="115" r="7"/><circle cx="678" cy="57" r="7"/><circle cx="749" cy="57" r="7"/><circle cx="816" cy="115" r="7"/><circle cx="899" cy="115" r="7"/></g></svg>
