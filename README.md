@@ -29,9 +29,11 @@ A Git-inspired version-control system I built from scratch. The Python engine st
 
 ## Engineering activity
 
-[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ryanmartin060708-code&bg_color=101d24&color=b9d5cb&line=85d6b3&point=e8f1eb&area=true&hide_border=true&custom_title=Contribution%20activity)](https://github.com/ryanmartin060708-code?tab=overview)
-
-[Browse recent contributions](https://github.com/ryanmartin060708-code?tab=overview) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aryanmartin060708-code) · [Browse repositories](https://github.com/ryanmartin060708-code?tab=repositories)
+| Activity | Explore on GitHub |
+| --- | --- |
+| Commits | [Browse gitmini’s commit history](https://github.com/ryanmartin060708-code/gitmini/commits/main/) |
+| Pull requests | [See my merged changes across repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aryanmartin060708-code&type=pullrequests) |
+| Repositories | [See my recently updated projects](https://github.com/ryanmartin060708-code?tab=repositories&sort=updated) |
 
 **gitmini project activity**
 
