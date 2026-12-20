@@ -1,11 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title">
-<title id="title">Ryan Martin • Software engineering • Bengaluru, India</title>
-<style>
-.trace{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.6s ease-out both}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){.trace{animation:none}}
-</style>
-<rect width="960" height="200" rx="14" fill="#101d24"/>
-<g font-family="system-ui,sans-serif"><text x="42" y="93" font-size="51" font-weight="650" fill="#f3f6ef">Ryan Martin</text><text x="44" y="136" font-size="22" fill="#a6daca">Software engineering · Bengaluru</text></g>
-<g fill="none" stroke-width="3" stroke-linecap="round"><path d="M505 115H914" stroke="#608a84"/><path class="trace" pathLength="1" d="M583 115C608 115 608 57 638 57H749C782 57 779 115 816 115H914" stroke="#a7e6c7"/></g>
-<g fill="#101d24" stroke="#a7e6c7" stroke-width="3"><circle cx="544" cy="115" r="7"/><circle cx="583" cy="115" r="7"/><circle cx="678" cy="57" r="7"/><circle cx="749" cy="57" r="7"/><circle cx="816" cy="115" r="7"/><circle cx="899" cy="115" r="7"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title desc">
+  <title id="title">Ryan Martin · Software engineering · Bengaluru</title>
+  <desc id="desc">A commit graph splits and merges, then follows the shape of a call option price above its payoff.</desc>
+  <style>
+    @media (max-width: 600px) {
+      .name {font-size: 72px}
+      .location {font-size: 31px}
+      .plot {transform: translate(144px,12px) scale(.85)}
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace {stroke-dasharray: 1; animation: draw 1.3s ease-out both}
+      @keyframes draw {from {stroke-dashoffset: 1} to {stroke-dashoffset: 0}}
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.25" fill="#47615f" opacity=".6"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="196" rx="16" fill="#101c21"/>
+  <path fill="url(#dots)" d="M456 12H936V184H456z" class="plot"/>
+  <g font-family="system-ui, sans-serif">
+    <text class="name" x="40" y="96" font-size="60" fill="#f5f6ed" font-weight="650" letter-spacing="-2">Ryan Martin</text>
+    <text class="location" x="44" y="139" font-size="23" fill="#b4cec9">Software engineering · Bengaluru</text>
+  </g>
+  <g class="plot" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M480 132H900M756 36V156" stroke="#45615f" stroke-width="1.5"/>
+    <path d="M662 132H756L916 50" stroke="#a4bcb8" stroke-width="2" stroke-dasharray="5 7"/>
+    <path d="M520 132C562 132 538 60 580 60H600C642 60 618 131.4 660 131.4M638 132C744 132 794 94 916 32" stroke="#45615f" stroke-width="2"/>
+    <path class="trace" pathLength="1" d="M520 132C562 132 538 60 580 60H600C642 60 618 131.4 660 131.4" stroke="#f5bf79" stroke-width="3.5"/>
+    <path class="trace" pathLength="1" d="M478 132H638C744 132 794 94 916 32" stroke="#8ce4c8" stroke-width="4"/>
+    <g fill="#101c21" stroke-width="3.5" stroke="#8ce4c8">
+      <circle cx="520" cy="132" r="7"/><circle cx="596" cy="132" r="7"/>
+      <circle cx="660" cy="131.4" r="7"/><circle cx="590" cy="60" r="7" stroke="#f5bf79"/>
+    </g>
+    <circle cx="756" cy="111.2" r="7" fill="#8ce4c8" stroke="#101c21" stroke-width="3"/>
+  </g>
+</svg>

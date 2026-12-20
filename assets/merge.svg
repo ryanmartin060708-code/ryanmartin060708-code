@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="160" viewBox="0 0 864 160" role="img" aria-labelledby="title desc">
+  <title id="title">Three-way merge in gitmini</title>
+  <desc id="desc">The base file has lines a, b and c. The first branch capitalizes a and the second capitalizes c. The merged file keeps both edits.</desc>
+  <!-- Example: gitmini/backend/tests/test_merge_diff.py, test_diff_and_nonoverlapping_merge. -->
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; font-size: 16px; fill: #253e46 }
+    .paper { fill: #f1f6f5 }
+    .guide { stroke: #d1dedd }
+    .ink { stroke: #54717c }
+    .teal { stroke: #087963 }
+    .amber { stroke: #a96012 }
+    .best { fill: #056957; font-weight: bold }
+    .gold { fill: #985512; font-weight: bold }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #d2e5e6 }
+      .paper { fill: #142128 }
+      .guide { stroke: #2d454e }
+      .ink { stroke: #91a9b4 }
+      .teal { stroke: #8ce4c8 }
+      .amber { stroke: #f5bf79 }
+      .best { fill: #8ce4c8 }
+      .gold { fill: #f5bf79 }
+    }
+    text { font-size: 20px; white-space: pre }
+    @media (max-width: 600px) {
+      text { font-size: 32px }
+    }
+  </style>
+  <rect class="paper" width="864" height="160" rx="12"/>
+  <g fill="none" stroke-width="3">
+    <path class="teal" d="M176 80 C257 80 232 36 308 36 M556 36 C632 36 607 80 688 80"/>
+    <path class="amber" d="M176 80 C257 80 232 124 308 124 M556 124 C632 124 607 80 688 80"/>
+    <g stroke-width="3" class="paper">
+      <circle class="ink" cx="176" cy="80" r="6"/>
+      <circle class="ink" cx="688" cy="80" r="6"/>
+      <circle class="teal" cx="308" cy="36" r="5"/>
+      <circle class="amber" cx="308" cy="124" r="5"/>
+      <circle class="teal" cx="556" cy="36" r="5"/>
+      <circle class="amber" cx="556" cy="124" r="5"/>
+    </g>
+  </g>
+  <g text-anchor="middle" dominant-baseline="central">
+    <text x="90" y="54">Base</text>
+    <text x="90" y="102">a b c</text>
+    <text x="432" y="36">Left  <tspan class="best">A</tspan> b c</text>
+    <text x="432" y="124">Right a b <tspan class="gold">C</tspan></text>
+    <text x="774" y="54">Merged</text>
+    <text x="774" y="102"><tspan class="best">A</tspan> b <tspan class="gold">C</tspan></text>
+  </g>
+</svg>

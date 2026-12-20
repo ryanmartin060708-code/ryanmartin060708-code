@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="160" viewBox="0 0 864 160" role="img" aria-labelledby="title desc">
+  <title id="title">Absolute error in the call price with 500 time steps</title>
+  <desc id="desc">The error falls from 0.007368 at 200 cells to 0.000267 at 400 cells, then rises to 0.001507 at 800 cells.</desc>
+  <!-- Source: black-scholes-pde/results/data/runtime_analysis.csv. Scale: 500 time steps, errors from 0 to 0.008. -->
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; font-size: 16px; fill: #253e46 }
+    .paper { fill: #f1f6f5 }
+    .guide { stroke: #d1dedd }
+    .ink { stroke: #54717c }
+    .teal { stroke: #087963 }
+    .amber { stroke: #a96012 }
+    .best { fill: #056957; font-weight: bold }
+    .gold { fill: #985512; font-weight: bold }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #d2e5e6 }
+      .paper { fill: #142128 }
+      .guide { stroke: #2d454e }
+      .ink { stroke: #91a9b4 }
+      .teal { stroke: #8ce4c8 }
+      .amber { stroke: #f5bf79 }
+      .best { fill: #8ce4c8 }
+      .gold { fill: #f5bf79 }
+    }
+    @media (max-width: 600px) {
+      text { font-size: 32px }
+      [x="136"] { transform: translateX(60px) }
+      .bars { transform: translateX(100px) scaleX(.76) }
+    }
+  </style>
+  <rect class="paper" width="864" height="160" rx="12"/>
+  <g text-anchor="end" dominant-baseline="central">
+    <text x="136" y="36">200 cells</text>
+    <text x="828" y="36">0.007368</text>
+    <text x="136" y="80">400 cells</text>
+    <text x="828" y="80" class="best">0.000267</text>
+    <text x="136" y="124">800 cells</text>
+    <text x="828" y="124">0.001507</text>
+  </g>
+  <g class="bars" fill="none" stroke-linecap="round">
+    <path class="guide" stroke-width="2" d="M172 36H704M172 80H704M172 124H704"/>
+    <g class="ink">
+      <path stroke-width="5" d="M172 36H661.98"/>
+      <circle cx="661.98" cy="36" r="4" stroke-width="5"/>
+    </g>
+    <g class="teal">
+      <path stroke-width="5" d="M172 80H189.77"/>
+      <circle cx="189.77" cy="80" r="4" stroke-width="5"/>
+    </g>
+    <g class="ink">
+      <path stroke-width="5" d="M172 124H272.21"/>
+      <circle cx="272.21" cy="124" r="4" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
